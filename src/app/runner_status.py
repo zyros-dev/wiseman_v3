@@ -1,0 +1,3 @@
+# Copyright (c) 2026 zyros-dev
+STOPPED_STATUS = 499
+UNKNOWN_STATUS = 520
